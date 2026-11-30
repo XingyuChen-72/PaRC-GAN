@@ -1,3 +1,0 @@
--r requirements.txt
-# Optional: only needed by parcgan.image_measurements.
-opencv-python-headless==4.11.0.86
