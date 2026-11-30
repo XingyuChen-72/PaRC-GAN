@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "review_evaluation_only",
+  "sha256": {
+    ".gitignore": "55e31c5370375c0db50bbb71bcda16c81c7e0ce5910c70fdf9fb7bf574f91f55",
+    "audit_release.py": "fe31a92e73d5eaa154ff3cd090eae88af996d3d7e3509bd54b178bc914116fca",
+    "configs/demo.json": "e4d38507dd4d3455dcbc1ffa4696aae28b27fca3184899dee6b86940df5e7fb0",
+    "data/README.md": "e59fafd5c55379baa74adc976b99e20a6de2adf42a8325d2620fe7f0fb83136e",
+    "demo_evaluation.py": "8326e173208bb2c24868c4fe6c8eb787341694730fb7f647c6f1318fe111d097",
+    "docs/EVALUATION.md": "938a6b6a6cfd03d35382a6d8c2be36c5241fbeff32bb938a7f0c2942391beae5",
+    "docs/RELEASE_SCOPE.md": "affe557d0e6f5e045d3a1e22be4049a588730cc313cee9f97203ad3a556f3d99",
+    "evaluate_statistics.py": "c7dc4d8c938f991284a4a7bc8f7987e9b8cb72a999232f72428e0456451d32d0",
+    "interfaces/__init__.py": "3a01eae0ffc2e0e84354294b517f0c10102319c7abcfe3ae079949c6d337239b",
+    "interfaces/generator.py": "f6d8044eda82a6a4ebda590554b2718fbda01e0c22d1078b0849c868bdadd6b4",
+    "parcgan/__init__.py": "ef78758bddd25937d4121a27f010dd219b22531cc234f34d3424c9fd97df3603",
+    "parcgan/classification.py": "15b9e648661cadacfd71c76fe778a9e6f12374b539e2e97dfd1ebff96b4f5569",
+    "parcgan/image_measurements.py": "7499295f718b79e239d5d2f3b5dc987f4ac443139d49dddb1dbf603f1535eec9",
+    "parcgan/ltcs.py": "20f3618b515672c5bdce501e94ec75f9db2b30b5e5b68f82012fe1b6889bfacf",
+    "parcgan/metrics.py": "883f714b1297a1c7c90c7f5049f5d5c8fe5c8d7cd14828612c911cd29b4bc4f0",
+    "parcgan/quality.py": "ba67ac83c19fba26f7710b1044635c68dc6050b8677846b4c9b7bbe4c88e7315",
+    "parcgan/statistics.py": "2106848ae64011bf0356d792252e9235eb2178f4bea60fe926c39110a2e56657",
+    "parcgan/symptom_reference.py": "bc818670fcd3e7fa4391ca509f382d57e24749cccc8b379c7b55863d774ea0d1",
+    "README.md": "e425ad9d1f3d692627d07b300055be8d92abad21ec4f41e644b8570db3a4648f",
+    "requirements-images.txt": "6c486919f3b07cd0b71fb64eeb0daa95e6f41b6f341d419ddd133c6f6727b9e6",
+    "requirements.txt": "106aa4eb15fb30037ca6f1fec77a1816e6558b2146dab3b0c2179e680a1fe86b",
+    "results/README.md": "f899c549d0331fe1af46c08bfd7149d8732651937e706395f401cb0347e75445",
+    "tests/test_evaluation.py": "25740814ba3b3c19b9672dd217461c9c2ca1dde2062fca4178c14348f667d65c"
+  }
+}
