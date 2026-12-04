@@ -1,6 +1,5 @@
 # PaRC-GAN: Prior-aware region-controllable lesion generation and trustworthiness-oriented augmentation for few-shot crop disease recognition
 
-Manuscript prepared for submission to *Computers and Electronics in Agriculture*.
 
 ## Overview
 
